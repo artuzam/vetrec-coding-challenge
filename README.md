@@ -25,6 +25,56 @@ npm run dev
 
 App runs at `http://localhost:5173` and calls the backend at `http://localhost:8000`.
 
+## Environment Variables (.env)
+
+You need a backend `.env` file. Frontend `.env` is optional unless your API URL differs from localhost.
+
+### Backend: `backend/.env`
+
+Create from example:
+
+```bash
+cd backend
+cp .env.example .env
+```
+
+Template:
+
+```env
+OPENAI_API_KEY=sk-your-real-openai-key
+OPENAI_MODEL=gpt-4.1
+```
+
+Required to run correctly:
+- `OPENAI_API_KEY`: required for LLM extraction.
+- `OPENAI_MODEL`: optional override; defaults to model used by the backend/BAML client.
+
+### Frontend: `frontend/.env` (optional)
+
+Create from example only if needed:
+
+```bash
+cd frontend
+cp .env.example .env
+```
+
+Template:
+
+```env
+VITE_API_URL=http://localhost:8000
+```
+
+Required to run correctly:
+- For local defaults, this is optional.
+- Set this when your backend runs on a different host/port.
+
+### Final run checklist
+
+1. Backend `.env` exists and has a valid `OPENAI_API_KEY`.
+2. Backend is running on port 8000.
+3. Frontend is running on port 5173.
+4. If backend URL is different, set `VITE_API_URL` in frontend `.env`.
+
 ## LLM Provider and Configuration
 
 The project uses **OpenAI GPT-4** for medical event extraction via BAML.

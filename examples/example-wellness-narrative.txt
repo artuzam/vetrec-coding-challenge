@@ -1,0 +1,9 @@
+Patient: Bella
+Species: Canine
+Breed: Labrador Retriever
+Age: 7y spayed female
+
+Narrative wellness transcript:
+05/17/2021 - Annual wellness visit. Exam overall normal. Mild dental tartar noted. Vaccines updated with DHPP and rabies. Weight stable at 64.2 lb.
+11/02/2022 - Recheck for itchy ears and paw licking. History of seasonal allergies. Otoscopic exam showed mild erythema in both ears. Started Apoquel 16 mg daily and advised weekly ear cleaning.
+04/18/2024 - Preventive visit. Owner reports itch control improved on Apoquel. No vomiting, diarrhea, or lameness. Rabies and DHPP current; next boosters not due today.

@@ -1,0 +1,9 @@
+SOAP style veterinary note
+
+S: 3-day history of vomiting and reduced appetite. Owner reports patient ate trash over the weekend. No coughing. No known drug allergies.
+O: Temperature 102.9 F, HR 132, RR 28. Mild dehydration noted. Abdomen tense on palpation.
+A: Suspected gastroenteritis; foreign body cannot be ruled out. CBC/Chem pending.
+P: Administered maropitant in clinic, prescribed bland diet, and recommended recheck if vomiting continues. Abdominal radiographs offered if signs worsen.
+
+Follow-up:
+06/03/2023 - Owner called back. Appetite improving but still soft stool. Maropitant continued for 2 more days.
